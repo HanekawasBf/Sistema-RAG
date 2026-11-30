@@ -1,0 +1,9 @@
+Reglamento del Laboratorio de Cómputo (texto de ejemplo):
+- Horario: El laboratorio abre de lunes a viernes de 8:00 a 20:00 y los sábados de 9:00 a 14:00. Los domingos permanece cerrado.
+- Acceso: Para entrar, el alumno debe mostrar su credencial vigente al encargado del laboratorio.
+- Reservaciones: Se puede reservar una computadora hasta con dos días de anticipación. Cada reservación dura máximo 2 horas.
+- Alimentos: No se permite ingresar alimentos ni bebidas al laboratorio, para proteger los equipos.
+- Software: Las computadoras tienen instalados Python, Visual Studio Code y Node.js. Para instalar otro programa se necesita autorización del encargado.
+- Impresiones: Cada alumno puede imprimir hasta 30 hojas por semana sin costo. Las hojas adicionales cuestan 1 peso cada una.
+- Préstamo de equipo: Las laptops se prestan por un máximo de 4 horas y solo se pueden usar dentro de las instalaciones.
+- Sanciones: Dañar un equipo por mal uso implica pagar la reparación, y tres faltas al reglamento suspenden el acceso por un mes.

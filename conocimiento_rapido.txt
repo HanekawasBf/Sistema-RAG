@@ -1,0 +1,4 @@
+Manual de Políticas de la Empresa:
+- Trabajo remoto: Todos los empleados tienen un horario híbrido. Deben ir a la oficina los martes, miércoles y jueves. Los lunes y viernes el trabajo remoto es opcional.
+- Vacaciones: Los empleados de tiempo completo reciben 20 días de vacaciones pagadas al año. Los días se acumulan cada mes.
+- Tecnologías: El lenguaje oficial del backend es Python y el framework oficial del frontend es React. Para desarrollo móvil se usa React Native.
